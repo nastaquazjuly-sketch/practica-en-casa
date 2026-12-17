@@ -1,0 +1,278 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #080808, #290e20, #080808);
+    color: white;
+    font-family: Georgia, serif;
+}
+
+/* ENCABEZADO */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #300d25, #100810);
+    border-bottom: 2px solid #e75480;
+}
+
+header h1 {
+    color: #ff8fab;
+    font-size: 38px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #ff4f87;
+}
+
+header p {
+    color: #f8dce8;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* MENU */
+nav {
+    background: #170b14;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #e75480;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #e75480;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* SECCIONES */
+section {
+    padding: 55px 20px;
+    text-align: center;
+    scroll-margin-top: 80px;
+}
+
+h2 {
+    color: #ff8fab;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #ffb6cb;
+    margin: 20px;
+}
+
+section p {
+    color: #f5dce7;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* FOTO PRINCIPAL */
+#Inicio img {
+    width: 190px;
+    max-width: 90%;
+    border-radius: 20px;
+    border: 3px solid #ff8fab;
+    box-shadow: 0 0 25px #e75480;
+    margin: 20px;
+    transition: 0.4s;
+}
+
+#Inicio img:hover {
+    transform: scale(1.05);
+}
+
+/* BOTONES */
+button {
+    background: #e75480;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff8fab;
+    color: #250c19;
+    transform: scale(1.08);
+}
+
+/* HISTORIA */
+#historia {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+#historia p {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* GALERÍA */
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.tarjeta {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+}
+
+.tarjeta img {
+    width: 230px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid #e75480;
+    box-shadow: 0 0 15px #a83261;
+    transition: 0.4s;
+}
+
+.tarjeta img:hover {
+    transform: translateY(-10px) rotate(2deg);
+}
+
+/* MAPA */
+#mapa img {
+    width: 350px;
+    max-width: 90%;
+    border-radius: 15px;
+    border: 2px solid #ff8fab;
+    box-shadow: 0 0 20px #e75480;
+}
+
+/* AUDIO */
+audio {
+    display: block;
+    margin: 45px auto;
+    max-width: 90%;
+}
+
+/* VIDEO */
+video {
+    max-width: 90%;
+    border: 3px solid #e75480;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #e75480;
+    height: 400px;
+}
+
+/* PREGUNTA FINAL */
+.ultimo {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #300d25, #100810);
+    border-top: 2px solid #e75480;
+}
+
+.ultimo h2 {
+    font-size: 27px;
+    text-shadow: 0 0 10px #ff4f87;
+}
+
+.ultimo p {
+    color: #f8dce8;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* RESPUESTA DE LOS BOTONES */
+#respuesta {
+    color: #ff8fab;
+    font-size: 28px;
+    margin-top: 25px;
+    text-shadow: 0 0 15px #ff4f87;
+    animation: aparecer 0.8s ease;
+}
+
+/* ANIMACIÓN DE RESPUESTA */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* CORAZONES */
+.corazon {
+    position: fixed;
+    top: -30px;
+    color: #ff5c91;
+    font-size: 22px;
+    animation: caer 5s linear forwards;
+    pointer-events: none;
+    z-index: 20;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .tarjeta img {
+        width: 85%;
+        height: 300px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    .ultimo h2 {
+        font-size: 22px;
+    }
+
+    #respuesta {
+        font-size: 23px;
+    }
+}
